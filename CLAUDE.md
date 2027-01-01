@@ -3,6 +3,7 @@
 Ogni giorno alle 15:00 (Europe/Rome) un'attività programmata pubblica UN video sul TikTok **Xaudistrict** tramite Windsor.ai (connector `tiktok_organic`, azione `create_video_post`).
 
 ## Procedura giornaliera
+0. Leggi anche `MARKETING_BRIEF.md` (strategia commerciale PERMANENTE di Leo): struttura, CTA e disclosure valgono per ogni video. Prepara DUE versioni: quella Instagram (spot completo con CTA "DM ME START"), da salvare in `instagram/` e mandare a Leo con SendUserFile insieme alla caption, e quella TikTok (senza blocco promozionale), l'unica che va pubblicata con Windsor.
 1. Se in `queue/` c'è un .mp4, pubblica quello (il più vecchio) e saltalo al punto 4.
 2. Altrimenti crea un video NUOVO seguendo `CREATIVE_BRIEF.md` (direzione creativa PERMANENTE data da Leo il 2027-01-01: leggilo tutto prima di iniziare; su stile, movimento, suono e controllo qualità prevale su ogni altra indicazione qui sotto):
    - Look: nero cinematografico, oro metallico realistico, avorio caldo, particelle, profondità di campo, grana; font condensati maiuscoli tipo Anton. NON usare gli stili precedenti (omino neon, sfondo blu notte con verde/rosso accesi): `engine/*.py` serve solo come riferimento tecnico per pipeline, audio e sincronizzazione.
