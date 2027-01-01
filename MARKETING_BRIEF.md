@@ -1,3 +1,5 @@
+> AGGIORNAMENTO 2027-01-01 (Leo): serve SOLO TikTok. Valgono struttura hook/problema/valore, qualità e varietà quotidiana. Blocco BRAND, servizi e CTA "DM ME START" restano qui solo per un eventuale ritorno su Instagram: NON usarli nei video TikTok.
+
 # Strategia commerciale permanente (data da Leo il 2027-01-01)
 Ogni video giornaliero è anche uno spot premium di XauDistrict. Obiettivo: contatti qualificati via DM su Instagram. Look: CREATIVE_BRIEF.md.
 
