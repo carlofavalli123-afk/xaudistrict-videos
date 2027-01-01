@@ -22,7 +22,12 @@ Ogni giorno alle 15:00 (Europe/Rome) un'attività programmata pubblica UN video 
 4. Sposta/copia il file pubblicato in `posted/`, fai commit e push su `main`, poi pubblica con video_url =
    `https://raw.githubusercontent.com/carlofavalli123-afk/xaudistrict-videos/main/posted/<file>.mp4`
    (verifica prima che l'URL risponda 200).
-5. Caption: hook breve in inglese + 1-2 righe di valore + "Follow for more gold lessons." + "Trading involves risk. Not financial advice." + 4-6 hashtag (#xauusd #goldtrading #forex #tradingtips #riskmanagement ...). is_ai_generated: true (voce realistica ElevenLabs + video AI: TikTok richiede l'etichetta per audio AI realistico). is_brand_organic: false, is_branded_content: false (valido solo perché il contenuto è educativo e non promuove nulla).
+5. Caption (regola di Leo, 2027-01-01): una descrizione NORMALE e breve, come la scriverebbe una persona. NON riportare né parafrasare le frasi, i numeri o i passaggi del video. 1-2 righe su cosa fa XauDistrict o sul tema in generale, poi "Follow for more.", avviso di rischio breve e 4-5 hashtag. Cambiala ogni giorno. Esempio:
+   "Gold trading education, one topic a day. Today: liquidity.
+   Follow for more.
+   Trading involves risk. Not financial advice.
+   #xauusd #goldtrading #forex #tradingeducation"
+   Parametri: is_ai_generated true (voce AI realistica: TikTok richiede l'etichetta), is_brand_organic false, is_branded_content false (valido solo perché il contenuto è educativo e non promuove nulla).
 6. Aggiungi una riga a `log.md`: data | file | argomento | esito (id post o errore). Commit + push.
 
 Suoni virali/trend TikTok: non si possono aggiungere via API, quindi niente.
